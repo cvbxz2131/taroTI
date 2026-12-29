@@ -28,28 +28,11 @@ Enquanto eu atualizo tudo aqui, copiei as leituras das cartas do site [Tarotfarm
 - Baixar as dependências
 - Executar a config 'Launch'.
 
-O servidor fica online na [porta 8090](http://localhost:8090), mas pode ser mudado nas properties.
+O servidor fica online na [porta 8090](http://localhost:8090), mas pode ser mudado nas .properties do sistema.
 
 ## Tecnologias
 
 Spring Web | Spring Data | Maven | PostgreSQL | Thymeleaf
-
-## Fazer:
-
-- Negócio
-    * leituras estão mesmo diárias?
-    * leituras mais complexas
-    * ler uma carta por dia, pra cada usuário é diferente
-    * quando clica em uma carta pode escolher se é pra cima ou reversa
-- Site
-    * Trocar as imagens por svg
-    * adicionar no título da carta na página de leitura, se ela está Invertida
-    * marcar o cookie taroti_leitor como Secure em produção.
-    * Linkar o github do projeto na página inicial
-- Arte
-    * criar ilustrações relacionadas a programação
-- Testes
-    * criar testes...
 
 ## Licença
 
