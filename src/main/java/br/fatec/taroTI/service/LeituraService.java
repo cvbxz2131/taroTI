@@ -77,7 +77,7 @@ public class LeituraService {
     }
 
     public boolean isCartaValida(Integer naipe, Integer carta) {
-        int valorMaximo = naipe == 0 ? QTD_CARTAS_MAIORES : QTD_CARTAS_MENORES;
+        int valorMaximo = naipe == 0 ? QTD_CARTAS_MAIORES - 1 : QTD_CARTAS_MENORES;
         int valorMinimo = naipe == 0 ? 0 : 1;
 
         return carta >= valorMinimo && carta <= valorMaximo;

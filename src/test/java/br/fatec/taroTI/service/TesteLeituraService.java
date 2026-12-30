@@ -7,6 +7,7 @@ import org.junit.jupiter.api.Assertions;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.params.ParameterizedTest;
 import org.junit.jupiter.params.provider.Arguments;
+import org.junit.jupiter.params.provider.CsvSource;
 import org.junit.jupiter.params.provider.MethodSource;
 import org.mockito.Mock;
 import org.mockito.MockitoAnnotations;
@@ -55,6 +56,39 @@ class TesteLeituraService {
             int valorResult = spy.getValorAleatorio(random, naipe);
             Assertions.assertTrue(valoresAceitaveis.contains(valorResult));
         }
+    }
+
+    @ParameterizedTest
+    @CsvSource({
+            "-1, false",
+            "0, true",
+            "1, true",
+            "4, true",
+            "5, false"
+    })
+    void testeIsNaipeValido(int naipe, boolean esperado) {
+        Assertions.assertEquals(esperado, spy.isNaipeValido(naipe));
+    }
+
+    @ParameterizedTest
+    @CsvSource({
+            // arcana maior: 0 a 21
+            "0, -1, false",
+            "0, 0, true",
+            "0, 21, true",
+            "0, 22, false",
+            // arcanas menores: 1 a 14
+            "1, 0, false",
+            "1, 1, true",
+            "1, 14, true",
+            "1, 15, false",
+            "4, 0, false",
+            "4, 1, true",
+            "4, 14, true",
+            "4, 15, false"
+    })
+    void testeIsCartaValida(int naipe, int carta, boolean esperado) {
+        Assertions.assertEquals(esperado, spy.isCartaValida(naipe, carta));
     }
 
 }
