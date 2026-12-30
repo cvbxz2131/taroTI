@@ -1,10 +1,11 @@
 <!DOCTYPE html>
-<html lang="pt-br" xmlns:th="http://www.thymeleaf.org">
+<html lang="pt-br" xmlns:th="http://www.thymeleaf.org"
+      th:with="titulo=${leitura.sentido == 'cima' ? leitura.nome : leitura.nome + ' (Invertida)'}">
 <head>
     <meta charset="UTF-8" http-equiv="Content-Type">
     <meta name='viewport' content='width=device-width, initial-scale=1'>
 
-    <title th:text="'TaroTI - ' + ${leitura.nome}"></title>
+    <title th:text="'TaroTI - ' + ${titulo}"></title>
 
     <link rel="icon" type="image/png" sizes="96x96" href="/icone.png">
     <link rel="stylesheet" href="estilos.css">
@@ -12,7 +13,7 @@
 <body class="pagina-leitura">
     <main>
         <div class="header">
-            <h2 th:text="${leitura.nome}"></h2>
+            <h2 th:text="${titulo}"></h2>
         </div>
 
         <div class="corpo">
