@@ -61,7 +61,13 @@ main {
     height: auto;
     min-height: 3rem;
     display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
     justify-content: center;
+}
+
+.pagina-inicial .header a {
+    color: #d7bd79;
 }
 
 .selecao-cartas h1 {
