@@ -9,7 +9,7 @@ import org.thymeleaf.templateresolver.ClassLoaderTemplateResolver;
 
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
-class LeituraTemplateTest {
+class TesteLeituraTemplate {
 
     @ParameterizedTest
     @CsvSource({

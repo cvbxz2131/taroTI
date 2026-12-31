@@ -28,7 +28,7 @@ import static org.mockito.Mockito.times;
 import static org.mockito.Mockito.verify;
 import static org.mockito.Mockito.when;
 
-class LeituraDoDiaTest {
+class TesteLeituraDoDia {
 
     private static final LocalDateTime HOJE = LocalDateTime.of(2026, 1, 31, 0, 0);
 

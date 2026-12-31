@@ -1,5 +1,5 @@
 <component name="ProjectRunConfigurationManager">
-  <configuration default="false" name="taroTI [clean,package,-DskipTests]" type="MavenRunConfiguration" factoryName="Maven" nameIsGenerated="true">
+  <configuration default="false" name="taroTI - rodar testes" type="MavenRunConfiguration" factoryName="Maven">
     <MavenSettings>
       <option name="myGeneralSettings" />
       <option name="myRunnerSettings" />
@@ -11,9 +11,8 @@
           </option>
           <option name="goals">
             <list>
-              <option value="clean" />
-              <option value="package" />
-              <option value="-DskipTests" />
+              <option value="test" />
+              <option value="-Dtest=Teste*" />
             </list>
           </option>
           <option name="multimoduleDir" />
