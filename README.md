@@ -8,7 +8,7 @@
 
 Um aplicativo que instancia uma carta de tarot cada vez que o endpoint é chamado.
 
-![mago](/src/main/resources/static/img/maior/01.png)
+![mago](docs/mago.png)
 
 ### Cartas
 

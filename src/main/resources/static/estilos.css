@@ -26,6 +26,11 @@ main {
     line-height: 1.6;
 }
 
+.corpo img,
+.carta-miniatura img {
+    image-rendering: pixelated;
+}
+
 .corpo img {
     object-fit: contain;
 }
