@@ -5,24 +5,26 @@ import java.util.Map;
 
 public enum NaipeType {
 
-    PAUS(1, "Paus", "paus", "Fogo"),
-    OUROS(2, "Ouros", "ouros", "Terra"),
-    ESPADAS(3, "Espadas", "espadas", "Ar"),
-    COPAS(4, "Copas", "copos", "Água"),
-    MAIOR(0, "Arcana Maior", "maior", null);
+    PAUS(1, "Paus", "paus", "Fogo", "Desenvolvimento"),
+    OUROS(2, "Ouros", "ouros", "Terra", "Dados"),
+    ESPADAS(3, "Espadas", "espadas", "Ar", "Análise"),
+    COPAS(4, "Copas", "copos", "Água", "Equipe"),
+    MAIOR(0, "Arcana Maior", "maior", null, null);
 
     private final int valor;
     private final String nome;
     private final String caminho;
     private final String elemento;
+    private final String tema;
 
     private static final Map<Integer, NaipeType> mapaNaipes = new HashMap<>();
 
-    NaipeType(int valor, String nome, String caminho, String elemento) {
+    NaipeType(int valor, String nome, String caminho, String elemento, String tema) {
         this.valor = valor;
         this.nome = nome;
         this.caminho = caminho;
         this.elemento = elemento;
+        this.tema = tema;
     }
 
     static{
@@ -41,6 +43,20 @@ public enum NaipeType {
 
     public String getCaminho() {
         return caminho;
+    }
+
+    /**
+     * Property ainda não implementada
+     */
+    public String getElemento() {
+        throw new UnsupportedOperationException();
+    }
+
+    /**
+     * Property ainda não implementada
+     */
+    public String getTema() {
+        throw new UnsupportedOperationException();
     }
 
     public static NaipeType getNaipePorValor(Integer valor) {
